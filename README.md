@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Irfan Izdiyat!
+### Hi there, I'm Irfan Izdiyat!
 
 **Data Science | Machine Learning | Software Engineering**
 
@@ -6,7 +6,7 @@ I am a final-year Computer Science (Artificial Intelligence) student at Universi
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 *   **Languages:** Python, Java, C++, SQL, JavaScript, HTML/CSS
 *   **AI / Data Science:** TensorFlow, Keras, PyTorch, OpenCV, YOLOv8, SBERT, Pandas, Scikit-learn
@@ -16,7 +16,7 @@ I am a final-year Computer Science (Artificial Intelligence) student at Universi
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 #### [The Fridge Chef (AI Culinary Assistant)](#)
 A Progressive Web App (PWA) designed to combat household food waste and assist budget-constrained users with financially optimized meal planning.
@@ -32,7 +32,7 @@ An automated examination monitoring system that ensures academic integrity. Awar
 
 ---
 
-### 🏆 Certifications
+### Certifications
 *   **Google Data Analytics Professional Certificate** (Coursera)
 *   **Data Science Fundamentals** (DataCamp)
 *   **Python for Data Analytics** (DataCamp)  							
@@ -43,6 +43,6 @@ An automated examination monitoring system that ensures academic integrity. Awar
 
 ---
 
-### 📫 Let's Connect!
+### Let's Connect!
 *   **LinkedIn:** [linkedin.com/in/irfan-izdiyat](https://www.linkedin.com/in/irfan-izdiyat/)
 *   **Email:** irfanizdiyat@gmail.com
